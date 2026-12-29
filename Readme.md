@@ -120,7 +120,7 @@ An end-to-end sustainability analytics project developed for a simulated $200M m
 I'm interested in opportunities and collaborations involving industrial sustainability, environmental assessment, ESG analytics, business intelligence and sustainable supply chains.
 
 - 💼 LinkedIn: [Hasibul Hasan](https://linkedin.com/in/hasib-hasan-scc)
-- 📊 Portfolio: [Notion Portfolio](https://app.notion.com/p/ESG-Sustainability-Decarbonization-Analysis-3d1762c8afbc80bbb869c88ba244483b)
-- 💻 GitHub: [Hasib1818](https://github.com/Hasib1818)
+- 📊 Portfolio: [Notion Portfolio](https://app.notion.com/p/Sustainability-Industrial-Analytics-Portfolio-441762c8afbc8079ae45e5232a10a410)
+- 💻 GitHub: [Hasibhasan01](https://github.com/hasibhasan01)
 
 **Turning industrial and environmental data into meaningful insights.**
